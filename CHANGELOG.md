@@ -1,3 +1,8 @@
+## 0.5.21
+
+- README：补充「为什么用它 / 三步上手 / Star 引导」
+- 品牌统一为 DSH Ops Workbench（AI 宝塔）
+
 ## 0.5.19
 
 - 新增 ops_upload：上传本地文件/文本到项目允许目录（项目级 upload_token 或 api_key 鉴权）

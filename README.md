@@ -8,6 +8,20 @@ and security, and does snapshot / deploy / rollback with automatic recovery.
 
 **21 tools + 1 skill. Includes BAOVOO hosting publish (`ops_publish_hosted`) and migration acceptance checks.**
 
+**Why this one is different:** most DSH plugins only read. This one *changes your server* — snapshot, deploy, rollback — and it refuses to deploy when the impact analysis shows a file would be deleted unexpectedly.
+
+```bash
+# 1. install
+dsh plugin --profile web add @liangjiehappy/dsh-ops
+# 2. point it at your OPS workbench
+dsh plugin config dsh-ops --set base=https://your-ops-host --set api_key=<key>
+# 3. ask: "检查一下 example.com" / "部署 example.com"
+```
+
+If this saves you an outage, **⭐ star the repo** — it is the only signal that tells us to keep maintaining it:
+<https://github.com/moldkey/dsh-ops-workbench>
+
+
 ## Install
 
 ```bash
