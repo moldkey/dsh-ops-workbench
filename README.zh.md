@@ -1,4 +1,4 @@
-# @liangjiehappy/dsh-ops — DSH 運維工作台
+# DSH Ops Workbench（AI 宝塔）— @liangjiehappy/dsh-ops
 
 [![deepseekbase](https://deepseekbase.com/badge/liangjiehappy-dsh-ops.svg)](https://deepseekbase.com/plugins/liangjiehappy-dsh-ops/)
 
