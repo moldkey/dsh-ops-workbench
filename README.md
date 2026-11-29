@@ -1,5 +1,5 @@
 [![DSHIO/T 10](https://dshio.org/badge/std.svg)](https://dshio.org/10/) [![deepseekbase](https://deepseekbase.com/badge/liangjiehappy-dsh-ops.svg)](https://deepseekbase.com/plugins/liangjiehappy-dsh-ops/)
-# @liangjiehappy/dsh-ops — DSH Ops Workbench
+# DSH Ops Workbench（AI 宝塔）— @liangjiehappy/dsh-ops
 
 [中文说明](README.zh.md)
 
