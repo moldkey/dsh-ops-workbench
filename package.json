@@ -36,10 +36,10 @@
     "ai-baota"
   ],
   "license": "MIT",
-  "homepage": "https://deepseekbase.com/work/",
+  "homepage": "https://github.com/moldkey/dsh-ops-workbench#readme",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/moldkey/dsh-ops.git"
+    "url": "git+https://github.com/moldkey/dsh-ops-workbench.git"
   },
   "dsh": {
     "bundle": {
@@ -72,5 +72,8 @@
   "exports": {
     ".": "./lib/index.js",
     "./client": "./lib/client.js"
+  },
+  "bugs": {
+    "url": "https://github.com/moldkey/dsh-ops-workbench/issues"
   }
 }
