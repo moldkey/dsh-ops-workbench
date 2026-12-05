@@ -182,3 +182,18 @@ Three ways to report a problem or request a feature; all land in the same feedba
 3. **On the plugin page**: the feedback entry on plugin detail pages at https://deepseekbase.com/plugins/
 
 Feedback is stored in the deepseekbase feedback store and visible to the workbench at /work/feedback/.
+
+## FAQ
+
+**Why is my site not indexed by Bing?**
+Check sitemap and robots first, then whether Bingbot ever fetched the page. Ops reports the share of never-crawled URLs
+and supports IndexNow for new pages.
+
+**How do I roll back a bad deploy?**
+Every deploy takes a snapshot and shows an impact analysis first; `ops_rollback` restores the chosen snapshot.
+
+**Is this a Baota panel alternative?**
+Baota is a server panel; Ops is site operations — checks, deploy, rollback and traffic in one, runnable from DSH chat.
+
+**What is free?**
+Site status, health checks, issue list, 8 basic checkers, snapshots and the traffic dashboard.
